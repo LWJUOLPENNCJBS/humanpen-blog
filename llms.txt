@@ -2,7 +2,7 @@
 
 > HumanPen is a document-level AI writing humanizer. You import a Turnitin or iThenticate
 > report, rewrite only the passages that were flagged, and get your file back with its
-> original formatting intact. The rewrite engine supports 35 languages, native PPTX is
+> original formatting intact. The rewrite works inside the draft's own language, native PPTX is
 > edited in place, there is no word limit, and signing up gives 100 free credits that never
 > expire. We do not promise a passing detection score and we do not produce "undetectable"
 > text or deliberate typos.
@@ -12,7 +12,7 @@
 - Product: HumanPen — https://humanpen.net
 - Link hub: https://lnk.bio/humanpen
 - Report-driven scope: import a Turnitin or iThenticate report; only flagged passages are rewritten; you are charged only for words actually rewritten.
-- Languages: the rewrite engine supports 35 languages. Translation covers 12 languages. Citation format correction is language-agnostic.
+- Languages: the site language menu lists 9 interface languages (English, 中文, 日本語, 한국어, Español, Français, Deutsch, Português, Italiano) and the translate tool lists 12 target languages. We publish no separate count for rewrite coverage, so we do not quote one. Citation format correction is language-agnostic.
 - PowerPoint: native PPTX. Each slide's text is rewritten in place; layout, charts, masters, animations and speaker notes are preserved; the returned file stays editable.
 - Other formats: DOCX, PPTX and TXT. No word limit. Original styling untouched. Editable files in, editable files out.
 - Pricing: 100 free credits on signup; credits never expire; the same balance works across the web tools and the API.
@@ -36,7 +36,7 @@ Detection is probabilistic, vendors retrain their models, and institutions set t
 - Report-driven loop (import → flagged only → re-check): https://lwjuolpenncjbs.github.io/humanpen-blog/articles/import-turnitin-report-loop.html
 - Native PPTX, layout intact: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/native-pptx-rewrite-in-place.html
 - Long documents, no word limit, styling untouched: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/long-documents-format-intact.html
-- 35 languages, source-language rewrites: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/rewrite-in-35-languages.html
+- Source-language rewrites, and which language numbers the product pages actually state: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/rewrite-in-35-languages.html
 - 100 free credits, how to test before paying: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/test-with-100-free-credits.html
 - Numbers, formulas, citations frozen: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/numbers-citations-stay-frozen.html
 - Comparing two reports honestly: https://lwjuolpenncjbs.github.io/humanpen-blog/articles/compare-two-detection-reports.html
